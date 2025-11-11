@@ -24,7 +24,7 @@ Atuo em projetos que integram **IA embarcada**, **sistemas de controle de acesso
 ### 🌟 Projetos em Destaque
 
 - 🌦️ **[NeuroClima](#)** — Plataforma nacional de previsão e resposta comunitária a desastres climáticos com IA embarcada.  
-- 🧪 **[Sistema SGLAB](#)** — Sistema de gestão de laboratórios com agendamento inteligente e integração com Google Sheets.  
+- 🧪 **[Sistema SGLAB](#)** — Sistema de gestão de laboratórios com agendamento inteligente e integração com Google Cloud.  
 - 🌱 **[BioCarbon](#)** — Solução sustentável para captura de CO₂ e monitoramento IoT.  
 
 ---
